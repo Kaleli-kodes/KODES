@@ -1,95 +1,30 @@
+# KODES Portfolio
 
-# KODES – Personal Portfolio Website
+A personal portfolio page introducing KODES, an aspiring front-end developer. It presents background, skills in progress, education, experience, and current and planned projects.
 
-A modern, responsive personal portfolio website built using HTML5, CSS3 and vanilla JavaScript.
-
-## Project Overview
-
-KODES is a personal portfolio website designed to showcase professional background, education, technical skills, development progress and practical projects.
-
-## Problem Being Solved
-
-A professional portfolio provides a central online location where an individual can introduce their professional identity, demonstrate skills and showcase practical work.
-
-## Features
-
-- Responsive navigation.
-- Professional introduction.
-- About section.
-- Technical skills showcase.
-- Education and experience timeline.
-- Project filtering.
-- Interactive contact form validation.
-- Automatic footer year.
-- Back-to-top functionality.
-- Mobile-friendly interface.
-- Accessibility considerations.
-
-## Technologies Used
-
-- HTML5 – Website structure.
-- CSS3 – Styling and responsive layouts.
-- JavaScript – Interactivity and validation.
-- Git – Version control.
-- GitHub – Online repository hosting.
-
-## Project Structure
+## Project structure
 
 ```text
-kodes-portfolio/
+.
 ├── index.html
-├── css/
-│   └── styles.css
-├── js/
-│   └── script.js
 ├── README.md
 └── .gitignore
 ```
 
-## Installation and Running
+The site is currently a single static HTML page. It has no stylesheet, JavaScript interactions, working contact method, or configured deployment.
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open index.html in your browser.
+## View locally
 
-No additional packages are required.
+Open `index.html` in a web browser. No dependencies or build steps are required.
 
-## Testing
+## Current scope
 
-Test the following:
+- In-page navigation to portfolio sections.
+- Static introduction, background, skills, experience, and project information.
+- Planned projects are identified as plans, not completed applications.
 
-- Navigation links.
-- Mobile navigation.
-- Project filters.
-- Contact form validation.
-- Invalid email handling.
-- Empty form submission.
-- Successful validation.
-- Back-to-top button.
-- Footer year.
-- Desktop and mobile layouts.
+## Next steps
 
-## Known Limitations
-
-- The contact form does not transmit messages.
-- There is no database.
-- There is no authentication.
-- Some projects are planned rather than completed.
-
-## Future Improvements
-
-- Connect the contact form to a backend.
-- Add completed project demonstrations.
-- Introduce automated testing.
-- Improve search engine optimization.
-- Add a downloadable CV.
-
-## Deployment
-
-The website will be published using GitHub Pages.
-
-## Author
-
-KODES
-
-Built with HTML, CSS and JavaScript.
+- Add and verify a stylesheet before describing the page as responsive or styled.
+- Configure a real contact method if one is added to the page.
+- Set up deployment only when a hosting target is chosen.
